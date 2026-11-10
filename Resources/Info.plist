@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key>
+    <string>en</string>
+    <key>CFBundleDisplayName</key>
+    <string>Wheelify</string>
+    <key>CFBundleExecutable</key>
+    <string>Wheelify</string>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
+    <key>CFBundleIconName</key>
+    <string>AppIcon</string>
+    <key>CFBundleIdentifier</key>
+    <string>app.wheelify.Wheelify</string>
+    <key>CFBundleInfoDictionaryVersion</key>
+    <string>6.0</string>
+    <key>CFBundleName</key>
+    <string>Wheelify</string>
+    <key>CFBundlePackageType</key>
+    <string>APPL</string>
+    <key>CFBundleShortVersionString</key>
+    <string>2.0.0</string>
+    <key>CFBundleVersion</key>
+    <string>20</string>
+    <key>LSMinimumSystemVersion</key>
+    <string>14.0</string>
+    <key>LSUIElement</key>
+    <true/>
+    <key>NSHumanReadableCopyright</key>
+    <string>Copyright © 2026 Wheelify. All rights reserved.</string>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Wheelify records voice memos and optional microphone audio during screen recordings when you use those radial tools.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>Wheelify reads and updates your Reminders so you can view and complete them from the radial wheel.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Wheelify uses AppleEvents to control media playback in Apple Music and Spotify from the center hub.</string>
+</dict>
+</plist>

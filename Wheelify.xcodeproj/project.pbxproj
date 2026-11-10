@@ -1,0 +1,580 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		03029E0C36989E732989329E /* Toast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29CB30D2EF562E1CD1E8AF32 /* Toast.swift */; };
+		0332E209D94E69C1A77BDA14 /* AskAndVoiceViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3ADC580CCBF4B49316CDF52D /* AskAndVoiceViews.swift */; };
+		0917B6ED8BDDBCDB57BCEFF0 /* main.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4DF63CB00F2404B317993606 /* main.swift */; };
+		0AA5436F8216436F230CB58C /* ClipboardAndNotesViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7DB8BE3A4139114B20A1C34 /* ClipboardAndNotesViews.swift */; };
+		1B0297022D941C32703D1700 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 664ABADFD61E4E1916C557C5 /* AppDelegate.swift */; };
+		1BA47DF21E3B729F4CC5E14C /* SelfTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3480DFDEE3CC6E79B9DEBC2 /* SelfTests.swift */; };
+		1BF800A6A962DF05F976F89B /* SystemServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0A1CC7BB07AE558DC6E9D7F2 /* SystemServices.swift */; };
+		292392560705E10262C8F97A /* Units.swift in Sources */ = {isa = PBXBuildFile; fileRef = F98DE8E0F01C3DB44D1A51D0 /* Units.swift */; };
+		2B35A249A01DDBF78B129A75 /* Assistant.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3DFC29E0D24A0B1C72DDADB5 /* Assistant.swift */; };
+		2DA5103A3DDEA2250903DC69 /* ClipboardStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C671D3E265AE9C578605770 /* ClipboardStore.swift */; };
+		2EFC051FD2165392790A4269 /* WheelifyTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4EEAF0B2482F71C66E42BC4 /* WheelifyTests.swift */; };
+		3269EA45C58F5C4F7DEE08E0 /* RingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F835D79D3E49966CC079B64C /* RingPanel.swift */; };
+		356D5F779179182810940287 /* HotKey.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4FA0E7188274CF702515F96 /* HotKey.swift */; };
+		3F0046CB4BF18B33A5F0EA20 /* AppIcon.icns in Resources */ = {isa = PBXBuildFile; fileRef = A4E1BD754A7BB497CB744A07 /* AppIcon.icns */; };
+		419FC4985884422B12A52356 /* AppSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 55719330DB0BD6E64679D1B4 /* AppSettings.swift */; };
+		512808AC4CA9B590E2A9D20C /* FloatingPanel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C5F5C9EB26E692C1725F12B /* FloatingPanel.swift */; };
+		5542947A5C63C1BF3A52658C /* Calculator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F158ADF7C988D4A44278324B /* Calculator.swift */; };
+		6E1D6CE34862793E5D15FF61 /* RingShapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7639E6B25686E65F51B006EB /* RingShapes.swift */; };
+		707C57A41465D0628EEFB51B /* CalculatorAndUnitsViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69E824220C45C19238CE1003 /* CalculatorAndUnitsViews.swift */; };
+		7C19462956300ECB29041FA9 /* Toolbox.swift in Sources */ = {isa = PBXBuildFile; fileRef = B13998D364DBFAE734E599B5 /* Toolbox.swift */; };
+		8444535BAB80457517094A23 /* RingItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 32419DF19DBF108DC83BFEF7 /* RingItem.swift */; };
+		89F0E07832E841C8AFAB48CE /* MouseTrigger.swift in Sources */ = {isa = PBXBuildFile; fileRef = A80B8ABBA81BA69BCBEA5073 /* MouseTrigger.swift */; };
+		8CDA0470FF408BC268A9B80C /* ClockAndProductivityViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD4C6CD8B2094A71E0E52EA0 /* ClockAndProductivityViews.swift */; };
+		948AD48A286E0B69A3514391 /* Services.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2978B1984D2DFEBA9C1891DA /* Services.swift */; };
+		98C0DD77EA75973238BCCF21 /* Glass.swift in Sources */ = {isa = PBXBuildFile; fileRef = 011AE4CDF175984C6A22D321 /* Glass.swift */; };
+		AB02C7AA1FB476C5E51302D1 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BCE3A60EA2F8CD17748D079A /* SettingsView.swift */; };
+		B1AA227C4BAE82030FB8F206 /* ClockService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7D1618153FA599D39B2A3F1B /* ClockService.swift */; };
+		D0E2AEFA93965E30377B99AD /* RingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B94BC1D4E7C1409909840637 /* RingView.swift */; };
+		D9C143A50195507CC9B1705B /* Keychain.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21FA0660D7BB7EFE29DA6A64 /* Keychain.swift */; };
+		DBC03DC9B114641DA811AE9A /* RingGeometry.swift in Sources */ = {isa = PBXBuildFile; fileRef = B4D4FC020BC2275768F6DF88 /* RingGeometry.swift */; };
+		DC962DE81E756243401E5EF9 /* DataStores.swift in Sources */ = {isa = PBXBuildFile; fileRef = D8665BB2F80674008AAC78FD /* DataStores.swift */; };
+		E4235A82D6884B05DF3B8815 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 686D8EFFC4D468BC6AD76409 /* Assets.xcassets */; };
+		F60813C63EE0B21F30BBAABA /* RingModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = BDD885FEE0FDD4ABB06D233F /* RingModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		65FDA391BE4C2A284DAB4EE6 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C3217DFF0FB5E34EDD2FC49D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 72865FDFA8C217253F0676DB;
+			remoteInfo = Wheelify;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		011AE4CDF175984C6A22D321 /* Glass.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Glass.swift; sourceTree = "<group>"; };
+		0A1CC7BB07AE558DC6E9D7F2 /* SystemServices.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemServices.swift; sourceTree = "<group>"; };
+		21FA0660D7BB7EFE29DA6A64 /* Keychain.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Keychain.swift; sourceTree = "<group>"; };
+		2978B1984D2DFEBA9C1891DA /* Services.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Services.swift; sourceTree = "<group>"; };
+		29CB30D2EF562E1CD1E8AF32 /* Toast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Toast.swift; sourceTree = "<group>"; };
+		32419DF19DBF108DC83BFEF7 /* RingItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingItem.swift; sourceTree = "<group>"; };
+		3ADC580CCBF4B49316CDF52D /* AskAndVoiceViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AskAndVoiceViews.swift; sourceTree = "<group>"; };
+		3DFC29E0D24A0B1C72DDADB5 /* Assistant.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Assistant.swift; sourceTree = "<group>"; };
+		4C08DA8410F78A01ED2060E9 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		4DF63CB00F2404B317993606 /* main.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = main.swift; sourceTree = "<group>"; };
+		55719330DB0BD6E64679D1B4 /* AppSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSettings.swift; sourceTree = "<group>"; };
+		664ABADFD61E4E1916C557C5 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		686D8EFFC4D468BC6AD76409 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		69E824220C45C19238CE1003 /* CalculatorAndUnitsViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalculatorAndUnitsViews.swift; sourceTree = "<group>"; };
+		75EB0E39A3C3771BD1072054 /* Wheelify.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Wheelify.entitlements; sourceTree = "<group>"; };
+		7639E6B25686E65F51B006EB /* RingShapes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingShapes.swift; sourceTree = "<group>"; };
+		7C5F5C9EB26E692C1725F12B /* FloatingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FloatingPanel.swift; sourceTree = "<group>"; };
+		7D1618153FA599D39B2A3F1B /* ClockService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockService.swift; sourceTree = "<group>"; };
+		9C671D3E265AE9C578605770 /* ClipboardStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardStore.swift; sourceTree = "<group>"; };
+		A4E1BD754A7BB497CB744A07 /* AppIcon.icns */ = {isa = PBXFileReference; lastKnownFileType = image.icns; path = AppIcon.icns; sourceTree = "<group>"; };
+		A4EEAF0B2482F71C66E42BC4 /* WheelifyTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WheelifyTests.swift; sourceTree = "<group>"; };
+		A80B8ABBA81BA69BCBEA5073 /* MouseTrigger.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouseTrigger.swift; sourceTree = "<group>"; };
+		B13998D364DBFAE734E599B5 /* Toolbox.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Toolbox.swift; sourceTree = "<group>"; };
+		B1F572FCFDAB9A27C762822F /* WheelifyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WheelifyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B3480DFDEE3CC6E79B9DEBC2 /* SelfTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelfTests.swift; sourceTree = "<group>"; };
+		B4D4FC020BC2275768F6DF88 /* RingGeometry.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingGeometry.swift; sourceTree = "<group>"; };
+		B94BC1D4E7C1409909840637 /* RingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingView.swift; sourceTree = "<group>"; };
+		BCE3A60EA2F8CD17748D079A /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		BDD885FEE0FDD4ABB06D233F /* RingModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingModel.swift; sourceTree = "<group>"; };
+		CD4C6CD8B2094A71E0E52EA0 /* ClockAndProductivityViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClockAndProductivityViews.swift; sourceTree = "<group>"; };
+		D15A8CD409D5121A356B209C /* Wheelify.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Wheelify.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D4FA0E7188274CF702515F96 /* HotKey.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HotKey.swift; sourceTree = "<group>"; };
+		D8665BB2F80674008AAC78FD /* DataStores.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataStores.swift; sourceTree = "<group>"; };
+		E7DB8BE3A4139114B20A1C34 /* ClipboardAndNotesViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ClipboardAndNotesViews.swift; sourceTree = "<group>"; };
+		F158ADF7C988D4A44278324B /* Calculator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Calculator.swift; sourceTree = "<group>"; };
+		F835D79D3E49966CC079B64C /* RingPanel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RingPanel.swift; sourceTree = "<group>"; };
+		F98DE8E0F01C3DB44D1A51D0 /* Units.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Units.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		BF8D21E9E84F4DF4F2CFEE1E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C4F12A3572FBE21543BA46A8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0BE7260212AA0A17DAB55B25 /* WheelifyTests */ = {
+			isa = PBXGroup;
+			children = (
+				A4EEAF0B2482F71C66E42BC4 /* WheelifyTests.swift */,
+			);
+			path = WheelifyTests;
+			sourceTree = "<group>";
+		};
+		14CDA2C15934DBCF2D7FF564 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				0BE7260212AA0A17DAB55B25 /* WheelifyTests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		25E24E9D50DB2783444D1D8C /* UI */ = {
+			isa = PBXGroup;
+			children = (
+				011AE4CDF175984C6A22D321 /* Glass.swift */,
+			);
+			path = UI;
+			sourceTree = "<group>";
+		};
+		272A765EE16FD3A577925CD3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				F6D24F4EE73BDDA7B91FF807 /* Wheelify */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		5548C1E1055A04955EFC6E16 /* Core */ = {
+			isa = PBXGroup;
+			children = (
+				55719330DB0BD6E64679D1B4 /* AppSettings.swift */,
+				D4FA0E7188274CF702515F96 /* HotKey.swift */,
+				21FA0660D7BB7EFE29DA6A64 /* Keychain.swift */,
+				A80B8ABBA81BA69BCBEA5073 /* MouseTrigger.swift */,
+				B3480DFDEE3CC6E79B9DEBC2 /* SelfTests.swift */,
+			);
+			path = Core;
+			sourceTree = "<group>";
+		};
+		832ACCA9852563E2DF3F1B1C /* App */ = {
+			isa = PBXGroup;
+			children = (
+				4DF63CB00F2404B317993606 /* main.swift */,
+				664ABADFD61E4E1916C557C5 /* AppDelegate.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		8916C45310B24E205C92B70E /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D15A8CD409D5121A356B209C /* Wheelify.app */,
+				B1F572FCFDAB9A27C762822F /* WheelifyTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9ABFF3D851FE4F67576D9646 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				686D8EFFC4D468BC6AD76409 /* Assets.xcassets */,
+				A4E1BD754A7BB497CB744A07 /* AppIcon.icns */,
+				4C08DA8410F78A01ED2060E9 /* Info.plist */,
+				75EB0E39A3C3771BD1072054 /* Wheelify.entitlements */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		AADD18DA9B33391206610D55 /* Tools */ = {
+			isa = PBXGroup;
+			children = (
+				3ADC580CCBF4B49316CDF52D /* AskAndVoiceViews.swift */,
+				69E824220C45C19238CE1003 /* CalculatorAndUnitsViews.swift */,
+				E7DB8BE3A4139114B20A1C34 /* ClipboardAndNotesViews.swift */,
+				CD4C6CD8B2094A71E0E52EA0 /* ClockAndProductivityViews.swift */,
+				B13998D364DBFAE734E599B5 /* Toolbox.swift */,
+			);
+			path = Tools;
+			sourceTree = "<group>";
+		};
+		AB48CFA305015276AB5620D4 = {
+			isa = PBXGroup;
+			children = (
+				272A765EE16FD3A577925CD3 /* Sources */,
+				9ABFF3D851FE4F67576D9646 /* Resources */,
+				14CDA2C15934DBCF2D7FF564 /* Tests */,
+				8916C45310B24E205C92B70E /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D1E785631E0AC55AA4625A13 /* Settings */ = {
+			isa = PBXGroup;
+			children = (
+				BCE3A60EA2F8CD17748D079A /* SettingsView.swift */,
+			);
+			path = Settings;
+			sourceTree = "<group>";
+		};
+		E71120D4714BD6C6207E4EA0 /* Panels */ = {
+			isa = PBXGroup;
+			children = (
+				7C5F5C9EB26E692C1725F12B /* FloatingPanel.swift */,
+				29CB30D2EF562E1CD1E8AF32 /* Toast.swift */,
+			);
+			path = Panels;
+			sourceTree = "<group>";
+		};
+		ED1D0CD5723DD7B2172AAE07 /* Ring */ = {
+			isa = PBXGroup;
+			children = (
+				B4D4FC020BC2275768F6DF88 /* RingGeometry.swift */,
+				32419DF19DBF108DC83BFEF7 /* RingItem.swift */,
+				BDD885FEE0FDD4ABB06D233F /* RingModel.swift */,
+				F835D79D3E49966CC079B64C /* RingPanel.swift */,
+				7639E6B25686E65F51B006EB /* RingShapes.swift */,
+				B94BC1D4E7C1409909840637 /* RingView.swift */,
+			);
+			path = Ring;
+			sourceTree = "<group>";
+		};
+		F01308C04A44BD7ADFAA3B3C /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				3DFC29E0D24A0B1C72DDADB5 /* Assistant.swift */,
+				F158ADF7C988D4A44278324B /* Calculator.swift */,
+				9C671D3E265AE9C578605770 /* ClipboardStore.swift */,
+				7D1618153FA599D39B2A3F1B /* ClockService.swift */,
+				D8665BB2F80674008AAC78FD /* DataStores.swift */,
+				2978B1984D2DFEBA9C1891DA /* Services.swift */,
+				0A1CC7BB07AE558DC6E9D7F2 /* SystemServices.swift */,
+				F98DE8E0F01C3DB44D1A51D0 /* Units.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		F6D24F4EE73BDDA7B91FF807 /* Wheelify */ = {
+			isa = PBXGroup;
+			children = (
+				832ACCA9852563E2DF3F1B1C /* App */,
+				5548C1E1055A04955EFC6E16 /* Core */,
+				ED1D0CD5723DD7B2172AAE07 /* Ring */,
+				E71120D4714BD6C6207E4EA0 /* Panels */,
+				F01308C04A44BD7ADFAA3B3C /* Services */,
+				AADD18DA9B33391206610D55 /* Tools */,
+				D1E785631E0AC55AA4625A13 /* Settings */,
+				25E24E9D50DB2783444D1D8C /* UI */,
+			);
+			path = Wheelify;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5D0127B18EE7FFC191E0E01F /* WheelifyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1570C4D0F100DFB5F1109AB7 /* Build configuration list for PBXNativeTarget "WheelifyTests" */;
+			buildPhases = (
+				DBA958A7378A46E5249DC865 /* Sources */,
+				C4F12A3572FBE21543BA46A8 /* Frameworks */,
+				29527BA9BC9C4A2D8521E2A3 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				83EFC9EAD57F1F06375A3797 /* PBXTargetDependency */,
+			);
+			name = WheelifyTests;
+			productName = WheelifyTests;
+			productReference = B1F572FCFDAB9A27C762822F /* WheelifyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		72865FDFA8C217253F0676DB /* Wheelify */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D3ACBE0AEDC735B7C4275A36 /* Build configuration list for PBXNativeTarget "Wheelify" */;
+			buildPhases = (
+				68794D95D50DF8ED5158D413 /* Sources */,
+				BF8D21E9E84F4DF4F2CFEE1E /* Frameworks */,
+				253694B87BCB5FB6ECA0DC84 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Wheelify;
+			productName = Wheelify;
+			productReference = D15A8CD409D5121A356B209C /* Wheelify.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C3217DFF0FB5E34EDD2FC49D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1540;
+				LastUpgradeCheck = 1540;
+				TargetAttributes = {
+					5D0127B18EE7FFC191E0E01F = {
+						CreatedOnToolsVersion = 15.4;
+						TestTargetID = 72865FDFA8C217253F0676DB;
+					};
+					72865FDFA8C217253F0676DB = {
+						CreatedOnToolsVersion = 15.4;
+					};
+				};
+			};
+			buildConfigurationList = D6CC217727934A074E68F345 /* Build configuration list for PBXProject "Wheelify" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AB48CFA305015276AB5620D4;
+			productRefGroup = 8916C45310B24E205C92B70E /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				72865FDFA8C217253F0676DB /* Wheelify */,
+				5D0127B18EE7FFC191E0E01F /* WheelifyTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		253694B87BCB5FB6ECA0DC84 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E4235A82D6884B05DF3B8815 /* Assets.xcassets in Resources */,
+				3F0046CB4BF18B33A5F0EA20 /* AppIcon.icns in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		29527BA9BC9C4A2D8521E2A3 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		68794D95D50DF8ED5158D413 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0917B6ED8BDDBCDB57BCEFF0 /* main.swift in Sources */,
+				1B0297022D941C32703D1700 /* AppDelegate.swift in Sources */,
+				419FC4985884422B12A52356 /* AppSettings.swift in Sources */,
+				356D5F779179182810940287 /* HotKey.swift in Sources */,
+				D9C143A50195507CC9B1705B /* Keychain.swift in Sources */,
+				89F0E07832E841C8AFAB48CE /* MouseTrigger.swift in Sources */,
+				1BA47DF21E3B729F4CC5E14C /* SelfTests.swift in Sources */,
+				DBC03DC9B114641DA811AE9A /* RingGeometry.swift in Sources */,
+				8444535BAB80457517094A23 /* RingItem.swift in Sources */,
+				F60813C63EE0B21F30BBAABA /* RingModel.swift in Sources */,
+				3269EA45C58F5C4F7DEE08E0 /* RingPanel.swift in Sources */,
+				6E1D6CE34862793E5D15FF61 /* RingShapes.swift in Sources */,
+				D0E2AEFA93965E30377B99AD /* RingView.swift in Sources */,
+				512808AC4CA9B590E2A9D20C /* FloatingPanel.swift in Sources */,
+				03029E0C36989E732989329E /* Toast.swift in Sources */,
+				2B35A249A01DDBF78B129A75 /* Assistant.swift in Sources */,
+				5542947A5C63C1BF3A52658C /* Calculator.swift in Sources */,
+				2DA5103A3DDEA2250903DC69 /* ClipboardStore.swift in Sources */,
+				B1AA227C4BAE82030FB8F206 /* ClockService.swift in Sources */,
+				DC962DE81E756243401E5EF9 /* DataStores.swift in Sources */,
+				948AD48A286E0B69A3514391 /* Services.swift in Sources */,
+				1BF800A6A962DF05F976F89B /* SystemServices.swift in Sources */,
+				292392560705E10262C8F97A /* Units.swift in Sources */,
+				0332E209D94E69C1A77BDA14 /* AskAndVoiceViews.swift in Sources */,
+				707C57A41465D0628EEFB51B /* CalculatorAndUnitsViews.swift in Sources */,
+				0AA5436F8216436F230CB58C /* ClipboardAndNotesViews.swift in Sources */,
+				8CDA0470FF408BC268A9B80C /* ClockAndProductivityViews.swift in Sources */,
+				7C19462956300ECB29041FA9 /* Toolbox.swift in Sources */,
+				AB02C7AA1FB476C5E51302D1 /* SettingsView.swift in Sources */,
+				98C0DD77EA75973238BCCF21 /* Glass.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DBA958A7378A46E5249DC865 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2EFC051FD2165392790A4269 /* WheelifyTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		83EFC9EAD57F1F06375A3797 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 72865FDFA8C217253F0676DB /* Wheelify */;
+			targetProxy = 65FDA391BE4C2A284DAB4EE6 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		1D5C2FB762F375771A3A3372 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Resources/Wheelify.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 20;
+				DEVELOPMENT_TEAM = 9TKKPN6F59;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.wheelify.Wheelify;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		88F166B571FDB93AFB5831EE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = Resources/Wheelify.entitlements;
+				CODE_SIGN_IDENTITY = "-";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 20;
+				DEVELOPMENT_TEAM = 9TKKPN6F59;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Resources/Info.plist;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.productivity";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 2.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.wheelify.Wheelify;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		C5774292F3CDDF3735D83028 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9TKKPN6F59;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.wheelify.WheelifyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wheelify.app/Contents/MacOS/Wheelify";
+			};
+			name = Debug;
+		};
+		D7D1268773A416FE5DFB750C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				"CODE_SIGN_IDENTITY[sdk=macosx*]" = "Apple Development";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 9TKKPN6F59;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = app.wheelify.WheelifyTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Wheelify.app/Contents/MacOS/Wheelify";
+			};
+			name = Release;
+		};
+		E8A664B426DCB939B812EAF0 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		EE021C88C2F80797F2C6EAC5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		1570C4D0F100DFB5F1109AB7 /* Build configuration list for PBXNativeTarget "WheelifyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C5774292F3CDDF3735D83028 /* Debug */,
+				D7D1268773A416FE5DFB750C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D3ACBE0AEDC735B7C4275A36 /* Build configuration list for PBXNativeTarget "Wheelify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1D5C2FB762F375771A3A3372 /* Debug */,
+				88F166B571FDB93AFB5831EE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D6CC217727934A074E68F345 /* Build configuration list for PBXProject "Wheelify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E8A664B426DCB939B812EAF0 /* Debug */,
+				EE021C88C2F80797F2C6EAC5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = C3217DFF0FB5E34EDD2FC49D /* Project object */;
+}

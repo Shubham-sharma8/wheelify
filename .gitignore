@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Swift Package Manager & Xcode
+.build/
+.swiftpm/
+Packages/
+DerivedData/
+xcuserdata/
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# Built Bundles & Archives
+Wheelify.app/
+*.dmg
+*.pkg
+*.zip
+
+# Local Environment & Secrets
+.env
+.env.*
+!.env.example
