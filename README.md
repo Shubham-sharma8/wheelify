@@ -204,3 +204,10 @@ Contributions are warmly welcome! Please see [CONTRIBUTING.md](CONTRIBUTING.md) 
 ## License
 
 Wheelify is released under the **MIT License**. See [LICENSE](LICENSE) for full details.
+
+---
+
+## Official Website & Cogify Ecosystem
+
+- **Official Product Page:** [Wheelify — 16-Tool Radial Command Workspace for macOS](https://cogify.me/wheelify)
+- **All 22 Free Cogify Apps:** [cogify.me/products](https://cogify.me/products) · [cogify.me](https://cogify.me)
